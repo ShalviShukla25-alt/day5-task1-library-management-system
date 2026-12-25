@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover, search and manage books at the Library Hub.">
+  <title>Library Hub | Your world of books</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Library Hub home"><span class="brand-mark">L</span> Library<span>Hub</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#collection">Explore</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-link" href="#collection">Browse books <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> YOUR COMMUNITY LIBRARY</p>
+        <h1>Stories open doors.<br><em>Find yours.</em></h1>
+        <p class="hero-text">A welcoming space to discover your next favourite book, learn something new, and let your imagination wander.</p>
+        <a class="primary-btn" href="#collection">Explore the collection <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="note-icon">✦</span><span><strong>Read. Discover. Grow.</strong><br>One book can change everything.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of books and a plant">
+        <div class="sun"></div><div class="art-label">A little more<br> wonder every day.</div>
+        <div class="book-stack">
+          <div class="book book-one"><span>THE ART OF<br>GROWING</span></div>
+          <div class="book book-two"><span>WILD<br>PLACES</span></div>
+          <div class="book book-three"><span>THE<br>CREATIVE<br>MIND</span></div>
+        </div>
+        <div class="plant"><i></i><i></i><i></i><b></b></div>
+        <div class="art-floor"></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Library highlights">
+      <div><strong>12k+</strong><span>Books to explore</span></div>
+      <div><strong>3.5k+</strong><span>Happy readers</span></div>
+      <div><strong>24/7</strong><span>Online discovery</span></div>
+      <div><strong>100%</strong><span>Love for learning</span></div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">PICK YOUR NEXT READ</p><h2>Popular this week</h2></div>
+        <p>Thoughtful reads, hand-picked for curious minds.</p>
+      </div>
+      <form class="search-form" id="searchForm" role="search">
+        <label class="sr-only" for="bookSearch">Search books by title or author</label>
+        <span aria-hidden="true">⌕</span>
+        <input id="bookSearch" type="search" placeholder="Search by title or author..." maxlength="60">
+        <button type="submit">Search</button>
+      </form>
+      <p class="result-message" id="resultMessage" aria-live="polite">Showing all featured books.</p>
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card" data-title="the silent patient" data-author="alex michaelides">
+          <div class="cover cover-1"><span>THE<br>SILENT<br>PATIENT</span><small>ALEX MICHAELIDES</small></div>
+          <div class="book-info"><p class="book-category">MYSTERY · FICTION</p><h3>The Silent Patient</h3><p>Alex Michaelides</p><span class="availability">Available</span></div>
+        </article>
+        <article class="book-card" data-title="atomic habits" data-author="james clear">
+          <div class="cover cover-2"><span>ATOMIC<br>HABITS</span><small>JAMES CLEAR</small></div>
+          <div class="book-info"><p class="book-category">SELF-HELP</p><h3>Atomic Habits</h3><p>James Clear</p><span class="availability">Available</span></div>
+        </article>
+        <article class="book-card" data-title="the alchemist" data-author="paulo coelho">
+          <div class="cover cover-3"><span>THE<br>ALCHEMIST</span><small>PAULO COELHO</small></div>
+          <div class="book-info"><p class="book-category">FICTION · CLASSIC</p><h3>The Alchemist</h3><p>Paulo Coelho</p><span class="availability">Available</span></div>
+        </article>
+        <article class="book-card" data-title="ikigai" data-author="hector garcia francesc miralles">
+          <div class="cover cover-4"><span>IKIGAI</span><small>THE JAPANESE SECRET</small></div>
+          <div class="book-info"><p class="book-category">LIFESTYLE</p><h3>Ikigai</h3><p>Héctor García & Francesc Miralles</p><span class="availability">Available</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No books found. Try another title or author.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-icon">✧</div>
+      <div><p class="eyebrow">MORE THAN JUST BOOKS</p><h2>A space for every curious mind.</h2><p>Library Hub makes it easy to find inspiring reads and build a lifelong reading habit. Explore the collection and let your next chapter begin.</p></div>
+      <a class="outline-btn" href="#collection">Find a book <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">L</span> Library<span>Hub</span></a><p>Made for readers, dreamers and learners.</p><small>© 2026 Library Hub. All rights reserved.</small></footer>
+</body>
+</html>
